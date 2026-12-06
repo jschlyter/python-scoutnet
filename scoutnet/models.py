@@ -80,7 +80,7 @@ class ScoutnetMember(ScoutnetBaseModel):
     confirmed_at: datetime.date
 
     current_term: ScoutnetPaymentStatus | None = Field(default=None)
-    current_term_due_date: datetime.date | None = Field(default=None)
+    current_term_due_date: str | None = Field(default=None)
 
     prev_term: ScoutnetPaymentStatus | None = Field(default=None)
 
