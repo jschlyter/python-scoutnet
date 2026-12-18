@@ -2,7 +2,7 @@ import datetime
 from enum import IntEnum, StrEnum
 from typing import Any, Self
 
-from pydantic import BaseModel, EmailStr, Field, field_validator
+from pydantic import BaseModel, EmailStr, Field, HttpUrl, field_validator
 from pydantic_extra_types.phone_numbers import PhoneNumber
 
 PhoneNumber.default_region_code = "SE"
@@ -64,6 +64,9 @@ class ScoutnetMember(ScoutnetBaseModel):
     postcode: str | None = Field(default=None)
     town: str | None = Field(default=None)
     country: str | None = Field(default=None)
+
+    avatar_updated: datetime.datetime | None = Field(default=None)
+    avatar_url: HttpUrl | None = Field(default=None)
 
     group: int
     group_text: str
