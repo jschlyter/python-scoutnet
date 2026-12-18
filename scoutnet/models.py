@@ -18,6 +18,7 @@ class ScoutnetSex(IntEnum):
 
 class ScoutnetPaymentStatus(StrEnum):
     PAID = "paid"
+    NOT_DUE_REMINDED = "not_due_reminded"
     NOT_DUE_UNPAID = "not_due_unpaid"
     NOT_INVOICED = "not_invoiced"
     UNPAID_OVERDUE = "unpaid_overdue"
